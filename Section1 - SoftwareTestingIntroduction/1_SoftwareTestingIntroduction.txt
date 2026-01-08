@@ -1,0 +1,84 @@
+WHT IS SOFTWARE  
+---------------
+
+collection of computer programs to perform some tasks
+
+
+types of softwares 
+
+1, System software   - device drivers, OS , servers 
+
+2, programming software - compilers , degguggers etc
+
+3, Application software - web apps , desktop apps, Mobile apps etc
+
+
+ROLE OF TESTING IN SDLC
+-----------------------
+
+Testing in the Software Development Life Cycle (SDLC) ensures that software is error-free, meets requirements, and delivers quality. It is performed at every stage:
+
+Requirement phase → validate clarity and feasibility
+
+Design phase → check architecture and testability
+
+Development phase → unit testing for code quality
+
+Integration phase → verify modules work together
+
+System phase → full application testing (functional, performance, security)
+
+UAT phase → confirm business/user needs
+
+Maintenance → regression testing after updates
+
+
+
+
+3PS 
+----
+
+The “3 Ps” in an organization usually refer to Purpose, People, and Process — three pillars that drive effective performance management and organizational success.
+
+
+PROJECT VS PRODUCT 
+------------------
+
+Project(developed for one specific customer,) = Temporary by definition, but can be long-term if it’s service-based (e.g., multi‑year support contracts).
+
+Product(created for many customers) = Ongoing by design, evolving for many customers.
+
+
+
+ERROR VS BUG VS FAILURE
+-----------------------
+
+
+Error → A human mistake made during software development (e.g., wrong logic in code).
+
+Bug/Defect → A flaw in the software code or design caused by an error, discovered during testing.****
+
+Failure → When the software does not perform as expected during execution (the defect shows up while running).
+
+
+
+
+Error (mistake by developer) → Defect/Bug (in the code) → Failure (seen when software runs).
+
+
+
+WHY WILL OCCUR ??
+----------------
+
+
+Human Errors
+
+Complexity 
+
+Changing Requirements 
+
+Time Pressure 
+
+Poor Communication 
+
+Environment Issues 
